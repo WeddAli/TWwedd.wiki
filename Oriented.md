@@ -30,4 +30,5 @@ Welcome to the user guide for the Simple Calculator. This document will provide 
 
 With these instructions, you should be able to perform basic calculations efficiently using the Simple Calculator. Happy calculating!
 
+To apply calculations on the calculator, click here:
 [This.calculater](https://www.a-calc.info/#google_vignette)
