@@ -1,5 +1,5 @@
 #  calculator
 
-[What is a calculator](#functional)
+1. [What is a calculator](#functional)
 
-[How to use the calculator](#task-oriented-document-simple-calculator)
+2. [How to use the calculator](#task-oriented-document-simple-calculator)
