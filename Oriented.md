@@ -32,3 +32,11 @@ With these instructions, you should be able to perform basic calculations effici
 
 To apply calculations on the calculator, click here:
 [This.calculater](https://www.a-calc.info/#google_vignette)
+
+help video:
+<div align="left">
+<a href="https://www.youtube.com/watch?v=paHBCahJ93g">
+<img src="https://img.youtube.com/vi/3GEc4DLop8lHyWO-/0.jpg
+style="width:100%;">
+</a>
+<div>
