@@ -1,10 +1,11 @@
+# Task
 Each procedure in a single page containing the following 
-# Summary
+## Summary
 What’s the purpose of this page
-# Prerequisites 
+## Prerequisites 
 What’s need to be done before starting the procedure 
-# Steps
+## Steps
 How to accomplish this procedure (video)
-# result
+## result
 How the result may appear 
-# Example
+## Example
